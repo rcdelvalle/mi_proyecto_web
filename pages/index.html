@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<!--
+Ejercicio práctico #1
+Iniciar repositorio Git y guardar cambios
+Lucía (Product Owner)
+Antes de empezar a trabajar colaborativamente, es importante que tu proyecto 
+esté bajo control de versiones. Esto te va a permitir registrar cambios, 
+volver atrás si algo sale mal, y organizar mejor tu progreso.
+
+Instrucciones:
+1. Iniciar Git en tu proyecto local
+○ Instalá Git: https://git-scm.com/
+○ Abrí la terminal en la carpeta de tu proyecto y ejecuta: git init
+2. Guardar tu primer cambio
+○ Asegurate de tener al menos un archivo HTML y un CSS vinculado. Ejecutá:
+○ git add .
+○ git commit -m "Inicio del proyecto con estructura HTML y estilos básicos"
+3. Consejos del equipo
+○ Hacé commits frecuentes a medida que avances.
+○ Usá mensajes descriptivos (ej: "Agregado formulario de contacto" o "Estilos de la barra de navegación").
+🛑Podés verificar tus commits con: git log --oneline
+
+Ejercicio práctico #2:
+Subir el proyecto a GitHub y publicarlo con GitHub Pages
+Ahora que tenés tu proyecto andando y con cambios registrados en Git, es momento de publicarlo online para que cualquiera pueda verlo desde cualquier dispositivo.
+¿Qué tenés que hacer?
+1. Crear un repositorio en GitHub
+○ Andá a github.com y creá un nuevo repositorio.
+○ Nombre sugerido: proyecto-final-ecommerce-[tu-nombre-apellido]
+2. Vincular tu proyecto local con GitHub
+En la terminal (dentro de la carpeta de tu proyecto), ejecutá:
+git remote add origin https://LINK DEL REPOSITORIO
+git branch -M main
+🛑Este comando renombra la rama actual a main, forzando el cambio si la rama ya existía.
+git push -u origin main
+🛑Este comando sube tu rama main al repositorio remoto (origin) y además le indica a Git que esa es la rama por defecto para futuros push.
+3. Publicar tu sitio con GitHub Pages
+○ Ingresá al repositorio en GitHub.
+○ Andá a la pestaña Settings > Pages.
+○ En “Branch”, seleccioná main y la carpeta / (root) si tu index.html está en la raíz.
+○ Guardá los cambios.
+○ GitHub te dará una URL como: https://tuusuario.github.io/proyecto-final-ecommerce-nombre-apellido
+4. Compartir
+○ Copiá ese enlace y compartilo en el aula virtual para que el equipo pueda ver tu progreso.
+
+-->
+
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title></title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="../css/styles.css">
+    </head>
+    <body>
+        <header>
+            <h1>Tienda</h1>
+
+        </header>
+
+        <nav id="inicio">
+            <ul>
+                <li><a href="#cafetera">Cafeteras</a></li>
+                <li><a href="#computadora">Computadoras</a></li>
+                <li><a href="#tablet">Tablets</a></li>
+                <li><a href="#celular">Celulares</a></li>
+                
+            </ul>
+        </nav>
+
+        <main>
+            <section class="productos">
+                <article id="cafetera">
+                    <img src="../img/cafetera.jfif" alt="Cafetera Eléctrica" width="300px" height="300px">
+
+                    <h2>Cafetera Eléctrica Whitenblack 1,5 Litros</h2>
+
+                    <p>
+                        Disfruta de un café excepcional con la Cafetera 
+                        Electrica Whitenblack en un elegante color negro. 
+                        Con capacidad para preparar hasta 15 tazas.
+                    </p>
+
+                    <p>$ 56.699,10</p>
+                    <br>
+
+                    <button type="button">
+                        <img src="../img/carrito-de-compras.png" alt="Carrito de compras" width="50">
+                    </button>
+
+                    <a href="#inicio">Ir al Inicio</a>
+
+                </article>
+
+                <article id="computadora">
+                    <img src="../img/computadora_01.jpg" alt="PC Lenovo ThinkCentre" width="300px" height="300px">
+
+                    <h2>PC Lenovo ThinkCentre</h2>
+
+                    <p>
+                        PC Lenovo ThinkCentre neo 55s Ryzen 7 16GB 
+                        RAM 512GB SSD Gen 6
+                    </p>
+
+                    <p>Precio lista $1.789.656</p>
+                    <br>
+
+                    <button type="button">
+                        <img src="../img/carrito-de-compras.png" alt="Carrito de compras" width="50">
+                    </button>
+
+                    <a href="#inicio">Ir al Inicio</a>
+
+                </article>
+
+                <article id="tablet">
+                    <img src="../img/tablet.jfif" alt="Tablet Samsung S6 LITE" width="300px" height="300px">
+
+                    <h2>
+                        Tablet Samsung S6 LITE 10,4" 64GB Azul Grado B 
+                        Reacondicionado
+                    </h2>
+
+                    <p>
+                        La Galaxy Tab S6 Lite combina estilo, portabilidad y 
+                        funcionalidad en un solo dispositivo. Con un diseño 
+                        moderno y un color azul que destaca, esta tablet 
+                        reacondicionada en excelente estado es perfecta para 
+                        quienes buscan una experiencia fluida y confiable, ya 
+                        sea para estudiar, trabajar o disfrutar de su contenido 
+                        favorito. Ligera, versátil y con todo lo que necesitás 
+                        para mantenerte conectado, donde sea que estés.
+                    </p>
+
+                    <p>
+                        $ 324.000,00
+                    </p>
+                    <br>
+
+                    <button type="button">
+                        <img src="../img/carrito-de-compras.png" alt="Carrito de compras" width="50">
+                    </button>
+
+                    <a href="#inicio">Ir al Inicio</a>
+
+                </article>
+
+                <article id="celular">
+                    <img src="../img/celular.jpg" alt="Motorola Celular Moto G06" width="300px" height="300px">
+
+                    <h2>Motorola Celular Moto G06</h2>
+
+                    <p>Motorola Celular Moto G06 Arabesque 4Gb 64Gb Pb970025Ar</p>
+
+                    <p>$ 219.999</p>
+                    <br>
+
+                    <button type="button">
+                        <img src="../img/carrito-de-compras.png" alt="Carrito de compras" width="50">
+                    </button>
+
+                    <a href="#inicio">Ir al Inicio</a>
+
+                </article>
+            </section>
+
+        </main>
+
+        <footer>
+            <p>© 2026 Mis Electrodomesticos. Todos los derechos reservados.</p>
+
+        </footer>
+    </body>
+</html>
