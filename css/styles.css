@@ -4,3 +4,44 @@
     box-sizing: border-box; 
 }
 
+body {
+    background-color: #F79A2D;
+}
+
+header {
+    padding: 10px;
+}
+
+nav {
+    padding: 10px;
+}
+
+ul {
+    display: flex;
+    justify-content: space-around;
+    text-decoration: none;
+    padding: 10px;
+    color: #014D26;
+    background-color: #35BEC4;
+}
+
+.productos {
+    margin: 5px;
+    padding: 10px;
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+main section article {
+    width: 400px;
+}
+
+
+footer {
+    margin: 5px;
+    padding: 10px;
+    color: #FFFFFF;
+    background-color: #000000;
+}
